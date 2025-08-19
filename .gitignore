@@ -1,0 +1,10 @@
+env/
+venv/
+ENV/
+.venv/
+__pycache__/
+*.pyc
+.env
+gemini_api_data.env
+.vscode/
+
